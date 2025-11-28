@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* Custom Theme Colors */
+:root {
+  --color-background: #2F3032;
+  --color-primary: #2472B3;
+  --color-secondary: #4AC03F;
+  --color-text: #FFFFFF;
+}
+
+/* Backgrounds */
+.bg-custom-theme { background-color: var(--color-background); }
+.bg-custom-primary { background-color: var(--color-primary); }
+.bg-custom-secondary { background-color: var(--color-secondary); }
+.bg-custom-card { background-color: #1e1f22; } /* dark card background */
+
+/* Text Colors */
+.text-custom-theme { color: var(--color-text); }
+.text-custom-primary { color: var(--color-primary); }
+.text-custom-secondary { color: var(--color-secondary); }
+.text-custom-light { color: rgba(255, 255, 255, 0.7); }
+.text-custom-lighter { color: rgba(255, 255, 255, 0.85); }
+
+/* Card shadow */
+.section-shadow { box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3); }
+
+/* Borders */
+.border-custom-primary { border-bottom: 2px solid var(--color-primary); }
+
+/* Flip card utilities */
+.perspective { perspective: 1000px; }
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+
+/* Inactive bullets */
+/* In your global CSS file or a CSS module */
+.swiper-pagination-bullet {
+  background-color: #4AC03F; /* inactive bullet = green */
+  opacity: 1; /* make them fully visible */
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #2472B3; /* active bullet = blue */
+}
+
+
+/* In global CSS (index.css) */
+html, body {
+  overflow-x: hidden;
+  scroll-padding-top: 80px;
+  overflow-y: auto; 
+}
+body{
+  overflow-y:hidden ;
+}
+
